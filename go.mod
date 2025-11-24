@@ -10,10 +10,10 @@ require (
 require (
 	github.com/go-chi/chi/v5 v5.2.3
 	github.com/testcontainers/testcontainers-go v0.40.0
-	helm.sh/helm/v3 v3.19.1
-	k8s.io/api v0.34.1
-	k8s.io/apimachinery v0.34.1
-	k8s.io/client-go v0.34.1
+	helm.sh/helm/v3 v3.19.2
+	k8s.io/api v0.34.2
+	k8s.io/apimachinery v0.34.2
+	k8s.io/client-go v0.34.2
 	sigs.k8s.io/kind v0.30.0
 )
 
